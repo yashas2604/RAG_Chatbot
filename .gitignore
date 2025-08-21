@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Local model caches
+~/.cache/
+*.bin
+*.pt
+
+# VS Code config
+.vscode/
+
+# React/node modules
+client/node_modules/
+client/dist/
